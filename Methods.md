@@ -62,7 +62,7 @@ $router->add('GET|POST', '/request', function()
 });
 ```
 
-**NOTE:**
+**INFO:**
 
 A post value must be sent in an object named **"_method"** for the Put, Delete, Patch, Options, Head methods.
 
