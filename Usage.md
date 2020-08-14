@@ -1,3 +1,20 @@
+## Install
+composer.json file:
+```json
+{
+    "require": {
+        "japerman/start-router": "^1"
+    }
+}
+```
+after run the install command.
+```
+$ composer install
+```
+OR run the following command directly.
+```
+$ composer require japerman/start-router
+```
 
 ## Quick Usage
 ```php
@@ -22,6 +39,11 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^ index.php [L]
 ```
 
+Congratulations! Now, you can use Start-router.
+
+If you have a problem, you can [contact me][support-url] or open new issue.
+
+[support-url]: https://github.com/izniburak/php-router#support
 
 ## Paths and Namespaces
 
@@ -85,3 +107,9 @@ $router->run();
   ]
 ]
 ```
+All settings that you can configure are as above.
+
+* **base_folder** => Application base folder. (For example: Directory where index.php file of your app) Default value: [getcwd()](http://php.net/manual/en/function.getcwd.php); 
+* **main_method** => This option is defining main method that the routes defined by controller() method for main route of the controller. 
+* **paths**       => Controllers and Middlewares paths of your Application.
+* **namespaces**  => Controllers and Middlewares namespaces of your Application.
