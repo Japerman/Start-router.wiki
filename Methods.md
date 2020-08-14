@@ -1,4 +1,4 @@
-PHP Router supports GET, POST, PUT, DELETE, OPTIONS, PATCH, HEAD, AJAX and ANY request methods.
+Start-router supports GET, POST, PUT, DELETE, OPTIONS, PATCH, HEAD, AJAX and ANY request methods.
 
 ## Usage 
 
@@ -62,7 +62,7 @@ $router->add('GET|POST', '/request', function()
 });
 ```
 
-**INFO:**
+**NOTE:**
 
 A post value must be sent in an object named **"_method"** for the Put, Delete, Patch, Options, Head methods.
 
